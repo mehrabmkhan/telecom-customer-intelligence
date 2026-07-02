@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telecom-customer-intelligence"
+version = "0.1.0"
+description = "Synthetic telecom churn intelligence lab"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+  "scikit-learn>=1.5",
+  "joblib>=1.4",
+]
+
+[project.scripts]
+telecom-churn = "telecom_customer_intelligence.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
